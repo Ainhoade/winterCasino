@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Winter Casino Kingdom</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Fondo nevado -->
+  <div class="snow-container"></div>
+
+  <header>
+    <h1>❄️ Winter Casino Kingdom ❄️</h1>
+    <nav>
+      <a href="#home">Inicio</a>
+      <a href="#dados">Dados</a>
+      <a href="#blackjack">BlackJack</a>
+      <a href="#ruleta">Ruleta</a>
+      <a href="#tragacoins">Tragacoins</a>
+    </nav>
+    <div class="balance">Coins: <span id="coins">1000</span></div>
+  </header>
+
+  <main>
+    <!-- HOME -->
+    <section id="home" class="card">
+      <h2>Bienvenido al Winter Casino Kingdom</h2>
+      <p>Disfruta de los mejores juegos de casino con temática de invierno. ¡Pon a prueba tu suerte!</p>
+      <ul>
+        <li><strong>Dados:</strong> Acierta la suma de dos dados y duplica tu apuesta.</li>
+        <li><strong>BlackJack:</strong> Usa la ruleta para obtener cartas del 1 al 12 y llega a 21.</li>
+        <li><strong>Ruleta:</strong> Apuesta número y color, con premios totales o parciales.</li>
+        <li><strong>Tragacoins:</strong> Tres símbolos iguales y ganas coins. ¡Con imágenes divertidas!</li>
+      </ul>
+    </section>
+
+    <!-- DADOS -->
+    <section id="dados" class="card game-section">
+      <h2>Dados 🎲</h2>
+      <label>Número (1-12): <input id="dice-number" type="number" min="1" max="12"></label>
+      <label>Apuesta: <input id="dice-bet" type="number" min="1"></label>
+      <button onclick="playDice()">Jugar</button>
+      <div id="dice-result" class="result"></div>
+    </section>
+
+    <!-- BLACKJACK -->
+    <section id="blackjack" class="card game-section">
+      <h2>BlackJack con Ruleta 🃏</h2>
+      <p>Llega a 21 usando la ruleta que genera cartas del 1 al 12.</p>
+      <button onclick="startBlackjack()">Iniciar partida</button>
+      <button onclick="hitBlackjack()">Pedir carta</button>
+      <button onclick="standBlackjack()">Plantarse</button>
+      <div id="bj-status" class="result"></div>
+    </section>
+
+    <!-- RULETA -->
+    <section id="ruleta" class="card game-section">
+      <h2>Ruleta 🎡</h2>
+      <label>Número (1-20): <input id="roulette-number" type="number" min="1" max="20"></label>
+      <label>Apuesta: <input id="roulette-bet" type="number" min="1"></label>
+      <button onclick="playRoulette()">Girar ruleta</button>
+      <div id="roulette-visual" class="roulette">
+        <div class="wheel"></div>
+        <div class="pointer">▲</div>
+      </div>
+      <div id="roulette-result" class="result"></div>
+    </section>
+
+    <!-- TRAGACOINS -->
+    <section id="tragacoins" class="card game-section">
+      <h2>Tragacoins 🎰</h2>
+      <label>Apuesta: <input id="slot-bet" type="number" min="1"></label>
+      <button onclick="playSlots()">Girar</button>
+      <div class="reels">
+        <span id="slot1">❄️</span>
+        <span id="slot2">❄️</span>
+        <span id="slot3">❄️</span>
+      </div>
+      <div id="slot-result" class="result"></div>
+    </section>
+  </main>
+
+  <footer>
+    <p>Créditos: Ain🦊</p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,126 @@
+@import url('https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap');
+
+body {
+  margin: 0;
+  font-family: 'Press Start 2P', cursive;
+  background: #0b0b0b;
+  color: #fff;
+  overflow-x: hidden;
+}
+
+header {
+  background: linear-gradient(90deg, #900, #c00);
+  text-align: center;
+  padding: 20px;
+  box-shadow: 0 0 15px #ff0000;
+  position: relative;
+}
+
+header nav {
+  margin: 10px 0;
+}
+
+header nav a {
+  margin: 0 10px;
+  color: #fff;
+  text-decoration: none;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+header nav a:hover { color: #ffaaaa; }
+
+header .balance {
+  margin-top: 5px;
+  font-size: 1rem;
+}
+
+main { padding: 20px; }
+
+.card {
+  background: rgba(255,255,255,0.05);
+  padding: 20px;
+  margin: 20px auto;
+  width: 90%;
+  max-width: 800px;
+  border-radius: 12px;
+  box-shadow: 0 0 20px rgba(255,0,0,0.5);
+  backdrop-filter: blur(5px);
+}
+
+button {
+  background: #900;
+  border: none;
+  padding: 10px 20px;
+  color: white;
+  cursor: pointer;
+  border-radius: 8px;
+  margin: 5px;
+  transition: 0.3s;
+}
+
+button:hover {
+  background: #c00;
+  transform: scale(1.05);
+}
+
+.result {
+  margin-top: 10px;
+  font-weight: bold;
+  font-size: 16px;
+}
+
+.reels span {
+  display: inline-block;
+  margin: 0 5px;
+  font-size: 2rem;
+}
+
+.roulette {
+  position: relative;
+  margin: 20px auto;
+  width: 150px;
+  height: 150px;
+}
+
+.wheel {
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;
+  border: 6px solid #fff;
+  background: conic-gradient(#c00 0deg 18deg, #900 18deg 36deg, #c00 36deg 54deg, #900 54deg 72deg, #c00 72deg 90deg, #900 90deg 108deg, #c00 108deg 126deg, #900 126deg 144deg, #c00 144deg 162deg, #900 162deg 180deg, #c00 180deg 198deg, #900 198deg 216deg, #c00 216deg 234deg, #900 234deg 252deg, #c00 252deg 270deg, #900 270deg 288deg, #c00 288deg 306deg, #900 306deg 324deg, #c00 324deg 342deg, #900 342deg 360deg);
+}
+
+.pointer {
+  position: absolute;
+  top: -10px;
+  left: 50%;
+  transform: translateX(-50%);
+  font-size: 24px;
+  color: #fff;
+}
+
+/* Fondo nevado */
+.snow-container {
+  position: fixed;
+  width: 100%;
+  height: 100%;
+  top:0;
+  left:0;
+  pointer-events: none;
+  z-index: 0;
+}
+
+.snowflake {
+  position: absolute;
+  top: -10px;
+  color: #fff;
+  font-size: 1rem;
+  user-select: none;
+  animation: fall linear infinite;
+}
+
+@keyframes fall {
+  0% { transform: translateY(0) rotate(0deg); }
+  100% { transform: translateY(110vh) rotate(360deg); }
+}
